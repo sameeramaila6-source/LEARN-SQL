@@ -1,0 +1,18 @@
+CREATE DATABASE college_db;
+USE college_db;
+
+CREATE TABLE students (
+    student_id INT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    branch VARCHAR(20),
+    cgpa DECIMAL(3, 2),
+    city VARCHAR(30)
+);
+INSERT INTO students VALUES
+(101, 'Aarav', 'CSE', 8.90, 'Hyderabad'),
+(102, 'Diya', 'ECE', 9.20, 'Vijayawada'),
+(103, 'Rohan', 'CSE', 7.80, 'Bengaluru'),
+(104, 'Sneha', 'IT', 8.50, 'Hyderabad'),
+(105, 'Karthik', 'MECH', 7.40, 'Chennai');
+UPDATE students SET cgpa = 9.05 WHERE student_id = 101;
+DELETE FROM students WHERE student_id = 105;
